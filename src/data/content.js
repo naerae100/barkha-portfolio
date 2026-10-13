@@ -19,7 +19,7 @@ export const profile = {
 };
 
 export const stats = [
-  { label: 'Years in data & research', value: 4, suffix: '+' },
+  { label: 'Years in data & research', value: 2, suffix: '+' },
   { label: 'M.S. Health & Data Science', value: 1, suffix: '', display: 'UNIVERSITY OF NEW SOUTH WALES' },
 ];
 
@@ -28,20 +28,20 @@ export const skillGroups = [
     title: 'Languages & Analytics',
     color: 'cyan',
     skills: [
-      { name: 'Python',  level: 92, note: 'Pandas · NumPy · Scikit-learn · Matplotlib' },
-      { name: 'SQL',     level: 90, note: 'Window functions · CTEs · Performance tuning' },
-      { name: 'R',       level: 78, note: 'tidyverse · ggplot2 · Shiny' },
-      { name: 'Excel',   level: 88, note: 'Power Query · Pivot · Advanced formulas' },
+      { name: 'Python', level: 92, note: 'Pandas · NumPy · Scikit-learn · Matplotlib' },
+      { name: 'SQL', level: 90, note: 'Window functions · CTEs · Performance tuning' },
+      { name: 'R', level: 78, note: 'tidyverse · ggplot2 · Shiny' },
+      { name: 'Excel', level: 88, note: 'Power Query · Pivot · Advanced formulas' },
     ],
   },
   {
     title: 'Visualization & BI',
     color: 'violet',
     skills: [
-      { name: 'Power BI',   level: 90, note: 'DAX · Power Query · Row-level security' },
-      { name: 'Tableau',    level: 75, note: 'LOD expressions · Storyboards' },
-      { name: 'R Shiny',    level: 72, note: 'Reactive UIs · Geospatial maps' },
-      { name: 'Streamlit',  level: 80, note: 'ML model demos · Dashboards' },
+      { name: 'Power BI', level: 90, note: 'DAX · Power Query · Row-level security' },
+      { name: 'Tableau', level: 75, note: 'LOD expressions · Storyboards' },
+      { name: 'R Shiny', level: 72, note: 'Reactive UIs · Geospatial maps' },
+      { name: 'Streamlit', level: 80, note: 'ML model demos · Dashboards' },
     ],
   },
   {
@@ -49,9 +49,9 @@ export const skillGroups = [
     color: 'pink',
     skills: [
       { name: 'Logistic Regression / XGBoost', level: 85, note: 'Classification · Hyperparameter tuning' },
-      { name: 'Time Series (ARIMA, Prophet)',  level: 80, note: 'Forecasting · Seasonality decomp' },
-      { name: 'Explainable AI (SHAP)',         level: 78, note: 'Feature attribution · Stakeholder trust' },
-      { name: 'Biostatistics',                 level: 82, note: 'Hypothesis testing · Survival analysis' },
+      { name: 'Time Series (ARIMA, Prophet)', level: 80, note: 'Forecasting · Seasonality decomp' },
+      { name: 'Explainable AI (SHAP)', level: 78, note: 'Feature attribution · Stakeholder trust' },
+      { name: 'Biostatistics', level: 82, note: 'Hypothesis testing · Survival analysis' },
     ],
   },
   {
@@ -59,9 +59,9 @@ export const skillGroups = [
     color: 'emerald',
     skills: [
       { name: 'ETL pipeline design', level: 80, note: 'Data cleaning · Integration' },
-      { name: 'Git / GitHub',        level: 85, note: 'Branching · PR workflows' },
-      { name: 'HubSpot CRM',         level: 75, note: 'Pipelines · Reporting' },
-      { name: 'BSL-2 Lab methods',   level: 88, note: 'ELISA · PCR · gel electrophoresis' },
+      { name: 'Git / GitHub', level: 85, note: 'Branching · PR workflows' },
+      { name: 'HubSpot CRM', level: 75, note: 'Pipelines · Reporting' },
+      { name: 'BSL-2 Lab methods', level: 88, note: 'ELISA · PCR · gel electrophoresis' },
     ],
   },
 ];
@@ -108,7 +108,7 @@ export const projects = [
     stack: ['R Shiny', 'Streamlit', 'ABS Data', 'leaflet'],
     metrics: [
       { label: 'NSW LGAs covered', value: '128' },
-      { label: 'Indicators',       value: '14' },
+      { label: 'Indicators', value: '14' },
       { label: 'Interactive layers', value: '6' },
     ],
     impact:
